@@ -2,4 +2,8 @@
 
 ### Create new project
 
-[[https://github.com/rajithaw/blob/master/material-ui-designer-wiki/create1.png|alt=create1]]
+![alt text](https://raw.githubusercontent.com/rajithaw/blob/master/material-ui-designer-wiki/create1.png)
+
+![alt text](https://raw.githubusercontent.com/rajithaw/blob/master/material-ui-designer-wiki/create2.png)
+
+![alt text](https://raw.githubusercontent.com/rajithaw/blob/master/material-ui-designer-wiki/create3.png)
