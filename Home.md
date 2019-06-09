@@ -2,7 +2,7 @@
 
 ### Create new project
 
-![alt text](https://raw.githubusercontent.com/rajithaw/blob/master/material-ui-editor-wiki/create1.gif)
+![alt text](https://raw.githubusercontent.com/rajithaw/blob/master/material-ui-editor-wiki/create1.png)
 
 ![alt text](https://raw.githubusercontent.com/rajithaw/blob/master/material-ui-editor-wiki/create2.png)
 
